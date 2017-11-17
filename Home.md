@@ -13,3 +13,6 @@ Assignment marking:
 10 marks - Teamwork Evidence
 
 40 marks - 8 Test case scenarios
+
+Follow the link below to access Git commands
+https://education.github.com/git-cheat-sheet-education.pdf
