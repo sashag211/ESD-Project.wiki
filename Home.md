@@ -16,3 +16,36 @@ Assignment marking:
 
 Follow the link below to access Git commands
 https://education.github.com/git-cheat-sheet-education.pdf
+
+Summary of projects tasks:
+Tasks
+
+Create new web app
+Create data base and populate with the supplied data
+Establish connection with data base and application
+
+Web app basic elements:
+-home page
+-navigation tab
+-login page
+-register page
+
+Members dashboard:
+-view outstanding balance
+-make payment
+-submit claim
+-List all claims and payments to date
+
+Admin dashboard:
+-list all members
+-list all outstanding balances
+-list all claims
+-list all new registration applications (new members)
+-upgrade member is payment is made
+-Process individual claim
+-suspend/resume membership
+-annual turnover (total income/total pay-outs)
+
+Filtering services:
+-google address validation 
+-weather services
